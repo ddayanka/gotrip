@@ -1,0 +1,63 @@
+@media screen and (max-width:1320px) {
+    .header__nav {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .banner {
+        height: 600px;
+    }
+
+    .banner__title {
+        font-size: 30px;
+    }
+
+    .catalog__wrap {
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width:1230px) {
+    .about__wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width:1140px) {
+    .contacts__wrap {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .contacts__title {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .banner {
+        height: 400px;
+    }
+
+    .banner__title {
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width:650px) {
+    .about__left {
+        max-width: 480PX;
+    }
+
+    .about__right {
+        max-width: 480px;
+    }
+}
+
+@media screen and (max-width:420px) {
+    .banner__title {
+        font-size: 20px;
+    }
+}
